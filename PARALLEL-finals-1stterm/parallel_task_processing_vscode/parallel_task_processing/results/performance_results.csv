@@ -1,0 +1,7 @@
+dataset_size,workers,sequential_time_seconds,parallel_time_seconds,speedup,faster_method
+10,4,0.000018,0.164228,0.0001,Sequential processing was faster for this workload.
+10000,4,0.001124,0.166413,0.0068,Sequential processing was faster for this workload.
+50000,4,0.005583,0.164121,0.0340,Sequential processing was faster for this workload.
+100000,4,0.010601,0.175462,0.0604,Sequential processing was faster for this workload.
+100000,4,0.010650,0.169770,0.0627,Sequential processing was faster for this workload.
+100000,4,0.010737,0.218343,0.0492,Sequential processing was faster for this workload.
